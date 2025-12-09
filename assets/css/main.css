@@ -1,0 +1,111 @@
+:root{
+    --font-family: "Open Sans", sans-serif;
+    --primary:#ff206e;
+}
+
+.navbar .nav-link{
+    color: #fff;
+}
+
+.colorprimary{
+    color: var(--primary);
+
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: var(--primary);
+}
+
+.hero{
+    background-image:url(./../img/bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.hero h1{
+font-size: 48px;
+font-weight: 800;
+} 
+
+.social .icon{
+    width:30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #222;
+    transition: .8s;
+}
+
+.social .icon:hover{
+    border:solid #fff;
+}
+
+
+.social .icon i{
+    font-size: 15px;
+
+}
+.Portfolio .nav-tabs{
+border-color: transparent;
+}
+
+.Portfolio .nav-tabs .nav-link {
+color: black;
+}
+
+.Portfolio .nav-tabs .nav-item.show .nav-link,.Portfolio .nav-tabs .nav-link.active {
+    color: var(--primary);
+    border-color: transparent;
+}
+
+
+.servicis{
+    background-image:url(./../img/dark_dot.jpg);
+     color: #fff;
+
+}
+
+.servicis .icon{
+    width: 50px; ;
+    height: 50px; ;
+}
+.icon svg path{
+    transition: .5s;
+}
+
+.servicis .card:hover .icon svg path{
+fill: var(--primary);
+}
+
+
+.Testimonial .carousel-indicators [data-bs-target] {
+   height: 5px;
+    width: 5px;
+   border-radius: 50%; 
+   color: black;
+   background-color: #222;
+}
+
+
+.Testimonials img{
+    width: 90px;
+height: 90px;
+}
+.Testimonials h3{
+    position: relative;
+}
+.Testimonials h3::after{
+content: '';
+position:absolute;
+background-color: var(--primary);
+display: block;
+height: 1px;
+width: 44px;
+left: 45px;
+top: 30px;
+}
+
+
+.about-content a{
+    color: black;
+}
